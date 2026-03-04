@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Boiler plate</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css" />
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/flag-icons.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+  <div class="header">
+    <!-- include partial -->
+    @@include('partials/navbar.html')
+  </div>
+  <div class="main-content">
+    <!-- <div class="banner">
+      <div id="myCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="assets/images/banner-1.jpg" class="d-block w-100" alt="Slide 1">
+            <div class="carousel-caption d-none d-md-block">
+              <h5>First Slide</h5>
+              <p>Some description for the first slide.</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="assets/images/banner-2.jpg" class="d-block w-100" alt="Slide 2">
+            <div class="carousel-caption d-none d-md-block">
+              <h5>Second Slide</h5>
+              <p>Some description for the second slide.</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="assets/images/banner-3.jpg" class="d-block w-100" alt="Slide 3">
+            <div class="carousel-caption d-none d-md-block">
+              <h5>Third Slide</h5>
+              <p>Some description for the third slide.</p>
+            </div>
+          </div>
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#myCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#myCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+
+      </div>
+    </div> -->
+    <section class="video-banner">
+      <div class="video-overlay"></div>
+      <video autoplay muted loop playsinline class="bg-video">
+        <source src="assets/images/banner.mp4" type="video/mp4">
+        Your browser does not support HTML5 video.
+      </video>
+
+      <div class="overlay-content">
+        <div class="container">
+          <div class="banner-text-bg animate__animated animate__slideInDown" id="banner">
+            <h1 id="heading" class="animate__animated animate__slideInLeft">Touch the Future. Track the Possibilities.
+            </h1>
+            <p id="paragraph" class="animate__animated animate__slideInRight">Empowering businesses with intelligent
+              tracking systems and scalable technology solutions.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <div class="web-content">
+      <div class="slides-wrapper">
+        <section class="section section-1">
+          <div class="section-content">
+            <div class="section-inner">
+              <h1>Let's check our solutions</h1>
+              <!-- <img class="image" src="assets/images/gps-vehicle-tracking-system-product-in-dubai-uae.png" alt="" /> -->
+              <div class="container">
+                <div id="multiCarousel" class="carousel slide custom-carousel" data-bs-ride="carousel">
+                  <div class="carousel-inner">
+
+                    <div class="carousel-item active">
+                      <div class="row">
+                        <div class="col-md-4">
+                          <div class="carousel-item-wrapper">
+                            <div>
+                              <img src="assets/images/gps-vehicle-tracking-system-product-in-dubai-uae.png"
+                                class="d-block w-100">
+                              <div class="carousel-item-content-wrapper">
+                                <h2>GPS Vehicle Tracking System UAE</h2>
+                                <p>We are the Industry Leaders in the development and implementation of GPS Vehicle
+                                  Tracking Systems UAE.
+                                  <a href="#" class="readmore">Read More</a>
+                                </p>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="col-md-4">
+                          <div class="carousel-item-wrapper">
+                            <div>
+                              <img src="assets/images/school-bus-tracking-2.png" class="d-block w-100">
+                              <div class="carousel-item-content-wrapper">
+                                <h2>School Bus Tracking</h2>
+                                <p>We provide the latest end-to-end School Bus Tracking and Location solutions in UAE
+                                  from hardware
+                                  <a href="#" class="readmore">Read More</a>
+                                </p>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="col-md-4">
+                          <div class="carousel-item-wrapper">
+                            <div>
+                              <img src="assets/images/fuel-monitoring-1.png" class="d-block w-100">
+                              <div class="carousel-item-content-wrapper">
+                                <h2>Fuel Monitoring System</h2>
+                                <p>Now no need to burn up your profits. Keep exact track of the fuel needs of your fleet
+                                  real-time, anytime.
+                                  <a href="#" class="readmore">Read More</a>
+                                </p>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="carousel-item">
+                      <div class="row">
+                        <div class="col-md-4">
+                          <div class="carousel-item-wrapper">
+                            <div>
+                              <img src="assets/images/temperature-monitoring-1.png" class="d-block w-100">
+                              <div class="carousel-item-content-wrapper">
+                                <h2>Temperature Monitoring</h2>
+                                <p>The greatest nightmare of any logistics entity is the movement of temperature
+                                  controlled goods. Now be in
+                                  <a href="#" class="readmore">Read More</a>
+                                </p>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="col-md-4">
+                          <div class="carousel-item-wrapper">
+                            <div>
+                              <img src="assets/images/delivery-task-management-system.png" class="d-block w-100">
+                              <div class="carousel-item-content-wrapper">
+                                <h2>Delivery & Task Management System</h2>
+                                <p>From factory to doorstep, keep track and manage movement and delivery of goods till
+                                  the end. Because
+                                  <a href="#" class="readmore">Read More</a>
+                                </p>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="col-md-4">
+                          <div class="carousel-item-wrapper">
+                            <div>
+                              <img src="assets/images/maintenance-management-system-1.png" class="d-block w-100">
+                              <div class="carousel-item-content-wrapper">
+                                <h2>Maintenance Management</h2>
+                                <p>Be on top at all aspects of keeping your fleet running smoothly on the road without a
+                                  glitch. No more.
+                                  <a href="#" class="readmore">Read More</a>
+                                </p>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                  </div>
+
+                  <button class="carousel-control-prev" type="button" data-bs-target="#multiCarousel"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                  </button>
+                  <button class="carousel-control-next" type="button" data-bs-target="#multiCarousel"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="section section-2">
+          <div class="section-content">
+            <div class="section-inner about-us">
+              <div class="container">
+                <div class="text-center">
+                  <h1>About us</h1>
+                </div>
+                <div class="row">
+                  <div class="col-md-6">
+                    <!-- <img src="assets/images/gps-vehicle-tracking-uae-about.png" class="animated-img"> -->
+                    <!-- <div class="image-wrapper">
+                      <img src="assets/images/gps-vehicle-tracking-uae-about.png" class="about-img">
+                      <img src="assets/images/gear.png" class="gear">
+                      <div class="chart-overlay">
+                        <span class="bar bar1"></span>
+                        <span class="bar bar2"></span>
+                        <span class="bar bar3"></span>
+                        <span class="bar bar4"></span>
+                        <span class="bar bar5"></span>
+                      </div>
+
+
+                    </div> -->
+                    <div class="mobile-screen-map">
+                   <div class="scene">
+
+  <div class="cloud cloud1"></div>
+
+  <div class="car-wrapper">
+
+    <!-- Replace this image with real PNG -->
+    <img src="assets/images/car-1.png" class="car-image" alt="Real Car">
+
+    <div class="location-icon">
+      <i class="bi bi-geo-alt-fill"></i>
+    </div>
+
+  </div>
+
+  <div class="road"></div>
+
+</div>
+
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="about-wrapper">
+                      <div class="about-content">
+                        <h2>Enabling simple and seamless GPS Fleet Management Solutions in UAE.</h2>
+                        <p>Touchworld Technology LLC was born as an innovative solutions provider to solve complex
+                          problems associated with Fleet Management in Dubai, UAE. From inception onwards Touchworld has
+                          pioneered a revolution in Logistics, Transportation and Location Solutions in Dubai, UAE. It
+                          all began with GPS Fleet Tracking and Location Solution in UAE that went beyond just tracking
+                          vehicles. The GPS Fleet Tracking and Location Solution made Seamless Logistics Management
+                          effortless.</p>
+                        <p>Within Dubai and the UAE, Touch World Technology is a pioneer in the field of GPS car
+                          tracking systems.It offered a simple and reliable solution for all the needs of Fleet Managers
+                          and Transportation Divisions.We are the best GPS Vehicle Tracking System Company in Dubai, UAE
+                          offering the most advanced GPS Based Tracking System.</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="section section-3">
+          <div class="section-content">
+            <div class="section-inner">
+              <div>
+                <h1>Our Clients</h1>
+                <!-- <img class="image" src="assets/images/gps-vehicle-tracking-system-product-in-dubai-uae.png" alt="" /> -->
+                <div class="container">
+                  <div id="multiCarousel" class="carousel slide clinte-carousel" data-bs-ride="carousel">
+                    <div class="carousel-inner">
+
+                      <div class="carousel-item active">
+                        <img src="assets/images/ddf.png" alt="">
+                        <img src="assets/images/aqiua12.png" alt="">
+                        <img src="assets/images/eram1.png" alt="">
+                        <img src="assets/images/rasai112.png" alt="">
+                      </div>
+
+                      <div class="carousel-item">
+                        <img src="assets/images/bridge-stone-02.jpg" alt="">
+                        <img src="assets/images/professional-02.png" alt="">
+                        <img src="assets/images/applemed-02.jpg" alt="">
+                        <img src="assets/images/admirals-logo.webp" alt="">
+                      </div>
+
+                    </div>
+
+                    <button class="carousel-control-prev" type="button" data-bs-target="#multiCarousel"
+                      data-bs-slide="prev">
+                      <span class="carousel-control-prev-icon"></span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#multiCarousel"
+                      data-bs-slide="next">
+                      <span class="carousel-control-next-icon"></span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="section section-4">
+          <div class="section-content">
+            <div class="section-inner products">
+              <div class="v-center">
+                <div class="container">
+
+                  <div class="row">
+                    <div class="col-md-12">
+                      <div class="text-center">
+                        <h1>Products</h1>
+                      </div>
+                    </div>
+                    <div class="col-md-6">
+                      <div class="product-wrapper">
+                        <div class="product-content">
+                          <h2>GPS Vehicle Tracking UAE</h2>
+                          <img src="assets/images/gps-vehicle-tracking-uae-logo.png" alt="" class="content-inside-logo">
+                          <p>GPS Vehicle Tracking in Dubai, UAE Now have your finger on the pulse of your fleet movement
+                            every second. That too every individual vehicle anywhere anytime.
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-md-6">
+                      <div class="globe-map">
+                        <div class="globe-wrapper">
+
+  <div class="globe"></div>
+
+  <div class="orbit">
+      <div class="location-icon">
+          <i class="bi bi-geo-alt-fill"></i>
+      </div>
+  </div>
+
+  <div class="product p1">GPS Vehicle Tracking UAE</div>
+  <div class="product p2">School Bus Tracking</div>
+  <div class="product p3">Fuel Monitoring System</div>
+  <div class="product p4">Software Solutions</div>
+
+</div>
+                      </div>
+                      
+
+                      <!-- <img src="assets/images/gps-vehicle-tracking-uae-about.png" class="animated-img"> -->
+                      <!-- <div class="hero-img-wrapper">
+                      <img src="assets/images/gps-vehicle-tracking-dubai-uae-1.png" class="hero-img">
+                      <div class="gps-dot"></div>
+                    </div> -->
+                      <!-- <div class="map-wrapper">
+
+                        <div class="map-grid"></div>
+
+                        <svg viewBox="0 0 900 550">
+                          <path id="routePath" d="M100 370
+           L200 420
+           L300 350
+           L400 300
+           L500 360
+           L650 200
+           L800 250" />
+                        </svg>
+
+                        <div class="vehicle"></div>
+
+                        <div class="point p1"></div>
+                        <div class="point p2"></div>
+                        <div class="point p3"></div>
+
+                      </div> -->
+                    </div>
+
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
+  <div class="footer">
+    <!-- include partial -->
+    @@include('partials/footer.html')
+  </div>
+  <script src="assets/js/jquery.min.js"></script>
+  <script src="assets/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/MotionPathPlugin.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+  <script src="assets/js/script.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+
+      function splitText(element) {
+        const text = element.textContent;
+        element.textContent = "";
+
+        text.split("").forEach(char => {
+          const span = document.createElement("span");
+          span.textContent = char === " " ? "\u00A0" : char;
+          element.appendChild(span);
+        });
+      }
+
+      function animateForward(element, speed = 60) {
+        const spans = element.querySelectorAll("span");
+
+        spans.forEach((span, i) => {
+          setTimeout(() => {
+            span.classList.add("green");
+          }, i * speed);
+        });
+
+        return spans.length * speed;
+      }
+
+      function animateReverse(element, speed = 60) {
+        const spans = element.querySelectorAll("span");
+        const total = spans.length;
+
+        spans.forEach((span, i) => {
+          setTimeout(() => {
+            span.classList.remove("green");
+          }, (total - i) * speed);
+        });
+
+        return spans.length * speed;
+      }
+
+      function startInfinite(element) {
+        let running = false;
+
+        function loop() {
+          if (!running) return;
+
+          const forwardTime = animateForward(element);
+
+          setTimeout(() => {
+            const reverseTime = animateReverse(element);
+
+            setTimeout(() => {
+              loop();
+            }, reverseTime + 300);
+
+          }, forwardTime + 300);
+        }
+
+        const observer = new IntersectionObserver(entries => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              if (!running) {
+                running = true;
+                loop();
+              }
+            } else {
+              running = false;
+            }
+          });
+        }, { threshold: 0.4 });
+
+        observer.observe(element);
+      }
+
+      const heading = document.getElementById("heading");
+      const paragraph = document.getElementById("paragraph");
+
+      splitText(heading);
+      splitText(paragraph);
+
+      startInfinite(heading);
+      startInfinite(paragraph);
+
+    });
+    gsap.registerPlugin(ScrollTrigger);
+
+    var panels = gsap.utils.toArray(".section");
+    panels.pop();
+
+    panels.forEach((panel, i) => {
+      // Get the element holding the content inside the panel
+      let innerpanel = panel.querySelector(".section-inner");
+
+      // Get the Height of the content inside the panel
+      let panelHeight = innerpanel.offsetHeight;
+      console.log(panelHeight);
+
+      // Get the window height
+      let windowHeight = window.innerHeight;
+
+      let difference = panelHeight - windowHeight;
+
+      // ratio (between 0 and 1) representing the portion of the overall animation that's for the fake-scrolling. We know that the scale & fade should happen over the course of 1 windowHeight, so we can figure out the ratio based on how far we must fake-scroll
+      let fakeScrollRatio =
+        difference > 0 ? difference / (difference + windowHeight) : 0;
+
+      // if we need to fake scroll (because the panel is taller than the window), add the appropriate amount of margin to the bottom so that the next element comes in at the proper time.
+      if (fakeScrollRatio) {
+        panel.style.marginBottom = panelHeight * fakeScrollRatio + "px";
+      }
+
+      let tl = gsap.timeline({
+        scrollTrigger: {
+          trigger: panel,
+          start: "bottom bottom",
+          end: () =>
+            fakeScrollRatio ? `+=${innerpanel.offsetHeight}` : "bottom top",
+          pinSpacing: false,
+          pin: true,
+          scrub: true,
+          pinType: "fixed",   // 🔥 VERY IMPORTANT
+          anticipatePin: 1
+        }
+      });
+
+      // fake scroll. We use 1 because that's what the rest of the timeline consists of (0.9 scale + 0.1 fade)
+      if (fakeScrollRatio) {
+        tl.to(innerpanel, {
+          yPercent: -100,
+          y: window.innerHeight,
+          duration: 1 / (1 - fakeScrollRatio) - 1,
+          ease: "none"
+        });
+      }
+      tl.fromTo(
+        panel,
+        { scale: 1, opacity: 1 },
+        { scale: 0.7, opacity: 0.5, duration: 0.9 }
+      ).to(panel, { opacity: 0, duration: 0.1 });
+    });
+
+
+    gsap.registerPlugin(MotionPathPlugin);
+
+    /* Draw Route */
+    gsap.to("#routePath", {
+      strokeDashoffset: 0,
+      duration: 4,
+      ease: "power2.out"
+    });
+
+    /* Move Vehicle */
+    gsap.to(".vehicle", {
+      duration: 10,
+      repeat: -1,
+      ease: "none",
+      motionPath: {
+        path: "#routePath",
+        align: "#routePath",
+        autoRotate: true,
+        alignOrigin: [0.9, 0.9],
+      }
+    });
+
+    /* Pulse Checkpoints */
+    gsap.to(".point", {
+      scale: 1.6,
+      opacity: 0.5,
+      repeat: -1,
+      yoyo: true,
+      duration: 1,
+      stagger: 0.1
+    });
+    gsap.to(".message", {
+      opacity: 1,
+      y: 0,
+      stagger: 1.5,
+      duration: 0.6,
+      delay: 1
+    });
+  </script>
+</body>
+
+</html>

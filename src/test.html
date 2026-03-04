@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Navigation Animation</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+<style>
+body{
+  margin:0;
+  overflow:hidden;
+  height:100vh;
+  background:linear-gradient(to top,#6ec6ff 0%, #b3e5fc 60%, #e1f5fe 100%);
+  display:flex;
+  justify-content:center;
+  align-items:flex-end;
+}
+
+/* ================= SKY CLOUDS ================= */
+
+.cloud{
+  position:absolute;
+  width:140px;
+  height:60px;
+  background:white;
+  border-radius:50px;
+  opacity:0.9;
+}
+
+.cloud:before,
+.cloud:after{
+  content:"";
+  position:absolute;
+  background:white;
+  border-radius:50%;
+}
+
+.cloud:before{
+  width:70px;
+  height:70px;
+  top:-35px;
+  left:15px;
+}
+
+.cloud:after{
+  width:80px;
+  height:80px;
+  top:-40px;
+  right:15px;
+}
+
+.cloud1{
+  top:80px;
+  animation:moveCloud 40s linear infinite;
+}
+
+.cloud2{
+  top:150px;
+  transform:scale(0.8);
+  animation:moveCloud 60s linear infinite;
+}
+
+@keyframes moveCloud{
+  from{ transform:translateX(-200px); }
+  to{ transform:translateX(120vw); }
+}
+
+/* ================= ROAD ================= */
+
+.road{
+  position:absolute;
+  bottom:0;
+  width:100%;
+  height:130px;
+  background:linear-gradient(to top,#1f1f1f,#333);
+  overflow:hidden;
+}
+
+.road::before{
+  content:"";
+  position:absolute;
+  top:65px;
+  width:200%;
+  height:4px;
+  background:repeating-linear-gradient(
+    to right,
+    #fff 0px,
+    #fff 40px,
+    transparent 40px,
+    transparent 80px
+  );
+  animation:roadMove 0.5s linear infinite;
+}
+
+@keyframes roadMove{
+  from{ transform:translateX(0); }
+  to{ transform:translateX(-80px); }
+}
+
+/* ================= CAR ================= */
+
+.car-wrapper{
+  position:relative;
+  margin-bottom:130px;
+}
+
+/* Suspension */
+.car-body{
+  position:relative;
+  width:230px;
+  height:65px;
+  border-radius:20px 30px 15px 15px;
+  background:linear-gradient(145deg,#ff5252,#c62828);
+  box-shadow:
+    inset -5px -5px 10px rgba(0,0,0,0.4),
+    inset 5px 5px 10px rgba(255,255,255,0.2),
+    0 15px 20px rgba(0,0,0,0.4);
+  animation:suspension 0.4s ease-in-out infinite;
+}
+
+@keyframes suspension{
+  0%,100%{ transform:translateY(0); }
+  50%{ transform:translateY(-4px); }
+}
+
+/* Roof */
+.car-body::before{
+  content:"";
+  position:absolute;
+  top:-32px;
+  left:55px;
+  width:120px;
+  height:45px;
+  background:linear-gradient(145deg,#2ecc71,#1b8f4f);
+  border-radius:25px 25px 8px 8px;
+}
+
+/* ================= SPOKE WHEELS ================= */
+
+.wheel{
+  position:absolute;
+  bottom:-30px;
+  width:65px;
+  height:65px;
+  border-radius:50%;
+  background:radial-gradient(circle at 30% 30%, #444, #000 70%);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  animation:spin 0.5s linear infinite;
+  box-shadow:
+    inset -6px -6px 10px rgba(0,0,0,0.8),
+    inset 6px 6px 10px rgba(255,255,255,0.1),
+    0 8px 10px rgba(0,0,0,0.5);
+}
+
+.wheel.left{ left:15px; }
+.wheel.right{ right:15px; }
+
+.rim{
+  position:relative;
+  width:40px;
+  height:40px;
+  border-radius:50%;
+  background:radial-gradient(circle,#ddd,#999);
+}
+
+.rim span{
+  position:absolute;
+  top:50%;
+  left:50%;
+  width:3px;
+  height:40px;
+  background:#666;
+  transform-origin:center;
+}
+
+.rim span:nth-child(1){ transform:translate(-50%,-50%) rotate(0deg); }
+.rim span:nth-child(2){ transform:translate(-50%,-50%) rotate(45deg); }
+.rim span:nth-child(3){ transform:translate(-50%,-50%) rotate(90deg); }
+.rim span:nth-child(4){ transform:translate(-50%,-50%) rotate(135deg); }
+
+@keyframes spin{
+  from{ transform:rotate(0deg); }
+  to{ transform:rotate(360deg); }
+}
+
+/* ================= LOCATION ICON ================= */
+
+.location-icon{
+  position:absolute;
+  top:-70px;
+  left:50%;
+  transform:translateX(-50%);
+  font-size:36px;
+  color:#ff1744;
+  animation:bounce 1.2s ease-in-out infinite;
+  text-shadow:0 4px 10px rgba(0,0,0,0.4);
+}
+
+@keyframes bounce{
+  0%,100%{ transform:translate(-50%,0); }
+  50%{ transform:translate(-50%,-15px); }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Clouds -->
+<div class="cloud cloud1"></div>
+<div class="cloud cloud2"></div>
+
+<!-- Car -->
+<div class="car-wrapper">
+  <div class="car-body">
+
+      <div class="location-icon">
+        <i class="bi bi-geo-alt-fill"></i>
+      </div>
+
+      <div class="wheel left">
+        <div class="rim">
+          <span></span><span></span><span></span><span></span>
+        </div>
+      </div>
+
+      <div class="wheel right">
+        <div class="rim">
+          <span></span><span></span><span></span><span></span>
+        </div>
+      </div>
+
+  </div>
+</div>
+
+<!-- Road -->
+<div class="road"></div>
+
+</body>
+</html>

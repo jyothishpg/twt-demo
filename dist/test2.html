@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Real Car Animation</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+<style>
+
+body{
+  margin:0;
+  overflow:hidden;
+}
+
+/* ================= SKY ================= */
+
+.scene{
+  position:relative;
+  height:100vh;
+  overflow:hidden;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:linear-gradient(to top,#90caf9 0%, #bbdefb 60%, #e3f2fd 100%);
+}
+
+/* ================= CLOUDS ================= */
+
+.cloud{
+  position:absolute;
+  background:white;
+  border-radius:60px;
+  opacity:0.9;
+  filter:blur(1px);
+}
+
+.cloud::before,
+.cloud::after{
+  content:"";
+  position:absolute;
+  background:white;
+  border-radius:50%;
+}
+
+.cloud1{
+  width:200px;
+  height:65px;
+  top:100px;
+  animation:moveCloud 60s linear infinite;
+}
+.cloud1::before{ width:90px;height:90px;top:-45px;left:20px; }
+.cloud1::after{ width:100px;height:100px;top:-50px;right:20px; }
+
+@keyframes moveCloud{
+  from{ transform:translateX(-300px); }
+  to{ transform:translateX(120vw); }
+}
+
+/* ================= ROAD ================= */
+
+.road{
+  position:absolute;
+  bottom:0;
+  width:100%;
+  height:170px;
+  background:linear-gradient(to top,#111,#222 60%,#333);
+}
+
+.road::before{
+  content:"";
+  position:absolute;
+  top:85px;
+  width:200%;
+  height:6px;
+  background:repeating-linear-gradient(
+    to right,
+    #fff 0px,
+    #fff 60px,
+    transparent 60px,
+    transparent 140px
+  );
+  animation:roadMove 0.7s linear infinite;
+}
+
+@keyframes roadMove{
+  from{ transform:translateX(0); }
+  to{ transform:translateX(-140px); }
+}
+
+/* ================= REAL CAR IMAGE ================= */
+
+.car-wrapper{
+  position:relative;
+  margin-bottom:130px;
+  animation:suspension 0.5s ease-in-out infinite;
+}
+
+.car-image{
+  width:500px;
+  display:block;
+}
+
+/* soft shadow */
+.car-shadow{
+  position:absolute;
+  bottom:-30px;
+  left:50%;
+  transform:translateX(-50%);
+  width:350px;
+  height:40px;
+  background:radial-gradient(ellipse,rgba(0,0,0,0.6),transparent);
+}
+
+/* suspension effect */
+@keyframes suspension{
+  0%,100%{ transform:translateY(0); }
+  50%{ transform:translateY(-4px); }
+}
+
+/* Location Icon */
+.location-icon{
+  position:absolute;
+  top:-80px;
+  left:50%;
+  transform:translateX(-50%);
+  font-size:42px;
+  color:#ff1744;
+  animation:bounce 1.2s ease-in-out infinite;
+}
+
+@keyframes bounce{
+  0%,100%{ transform:translate(-50%,0); }
+  50%{ transform:translate(-50%,-18px); }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="scene">
+
+  <div class="cloud cloud1"></div>
+
+  <div class="car-wrapper">
+
+    <!-- Replace this image with real PNG -->
+    <img src="../src/assets/images/car-1.png" class="car-image" alt="Real Car">
+
+    <div class="car-shadow"></div>
+
+    <div class="location-icon">
+      <i class="bi bi-geo-alt-fill"></i>
+    </div>
+
+  </div>
+
+  <div class="road"></div>
+
+</div>
+
+</body>
+</html>
