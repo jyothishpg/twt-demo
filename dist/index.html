@@ -159,7 +159,8 @@
           <div class="banner-text-bg animate__animated animate__slideInDown" id="banner">
             <h1 id="heading" class="animate__animated animate__slideInLeft">Touch the Future. Track the Possibilities.
             </h1>
-            <p id="paragraph" class="animate__animated animate__slideInRight">Empowering businesses with intelligent tracking systems and scalable technology solutions.
+            <p id="paragraph" class="animate__animated animate__slideInRight">
+              Empowering businesses with intelligent tracking systems and scalable technology solutions.
             </p>
           </div>
         </div>
@@ -168,6 +169,57 @@
 
 
     <div class="web-content">
+      <section class="services-section">
+        <div class="container">
+
+          <div class="section-header">
+            <h2>Our Services</h2>
+            <p>Innovative IT solutions designed to accelerate your business growth</p>
+          </div>
+
+          <div class="services-grid">
+
+            <div class="service-card">
+              <div class="icon"><i class="bi bi-code-slash"></i></div>
+              <h3>Web Development</h3>
+              <p>Modern, scalable and responsive web applications tailored to your business.</p>
+            </div>
+
+            <div class="service-card">
+              <div class="icon"><i class="bi bi-phone"></i></div>
+              <h3>Mobile App Development</h3>
+              <p>High performance Android and iOS applications with seamless UI/UX.</p>
+            </div>
+
+            <div class="service-card">
+              <div class="icon"><i class="bi bi-cloud"></i></div>
+              <h3>Cloud Solutions</h3>
+              <p>Secure and scalable cloud infrastructure and DevOps services.</p>
+            </div>
+
+            <div class="service-card">
+              <div class="icon"><i class="bi bi-shield-lock"></i></div>
+              <h3>Cyber Security</h3>
+              <p>Advanced protection strategies to safeguard your digital assets.</p>
+            </div>
+
+            <div class="service-card">
+              <div class="icon"><i class="bi bi-bar-chart"></i></div>
+              <h3>Digital Marketing</h3>
+              <p>Data-driven marketing strategies to increase visibility and ROI.</p>
+            </div>
+
+            <div class="service-card">
+              <div class="icon"><i class="bi bi-gear"></i></div>
+              <h3>IT Consulting</h3>
+              <p>Expert consulting to streamline operations and boost efficiency.</p>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+
       <div class="slides-wrapper">
         <section class="section section-1">
           <div class="section-content">
@@ -299,8 +351,15 @@
                   <div class="glow-line"></div>
 
                   <p>
-                    Touchworld Technology LLC was born as an innovative solutions provider to solve complex problems associated with Fleet Management in Dubai, UAE. From inception onwards Touchworld has pioneered a revolution in Logistics, Transportation and Location Solutions in Dubai, UAE. It all began with GPS Fleet Tracking and Location Solution in UAE that went beyond just tracking vehicles. The GPS Fleet Tracking and Location Solution made Seamless Logistics Management effortless.</p>
-<p>Within Dubai and the UAE, Touch World Technology is a pioneer in the field of GPS car tracking systems.It offered a simple and reliable solution for all the needs of Fleet Managers and Transportation Divisions.We are the best GPS Vehicle Tracking System Company in Dubai, UAE offering the most advanced GPS Based Tracking System.
+                    Touchworld Technology LLC was born as an innovative solutions provider to solve complex problems
+                    associated with Fleet Management in Dubai, UAE. From inception onwards Touchworld has pioneered a
+                    revolution in Logistics, Transportation and Location Solutions in Dubai, UAE. It all began with GPS
+                    Fleet Tracking and Location Solution in UAE that went beyond just tracking vehicles. The GPS Fleet
+                    Tracking and Location Solution made Seamless Logistics Management effortless.</p>
+                  <p>Within Dubai and the UAE, Touch World Technology is a pioneer in the field of GPS car tracking
+                    systems.It offered a simple and reliable solution for all the needs of Fleet Managers and
+                    Transportation Divisions.We are the best GPS Vehicle Tracking System Company in Dubai, UAE offering
+                    the most advanced GPS Based Tracking System.
                   </p>
 
                   <div class="stats">
@@ -392,9 +451,17 @@
                         <div class="product-content">
                           <!-- <h2>GPS Vehicle Tracking UAE</h2>
                           <img src="assets/images/gps-vehicle-tracking-uae-logo.png" alt="" class="content-inside-logo"> -->
-                          <p>Today Logistics Management is a highly risky game you cannot afford to lose. Especially the transportation sector. A slight miscalculation or uncertainty can have a disastrous effect on your business. This is where our products can add tremendous value to your logistics business. Our products consist of both hardware and software so that they seamlessly integrate to enable you to maximize your strengths and smoothen over your problem areas. With our products you leave almost nothing to chance.</p>
+                          <p>Today Logistics Management is a highly risky game you cannot afford to lose. Especially the
+                            transportation sector. A slight miscalculation or uncertainty can have a disastrous effect
+                            on your business. This is where our products can add tremendous value to your logistics
+                            business. Our products consist of both hardware and software so that they seamlessly
+                            integrate to enable you to maximize your strengths and smoothen over your problem areas.
+                            With our products you leave almost nothing to chance.</p>
 
-<p>Our products are time tested and across a wide range of transportation vehicles. But then it’s more than just that. We also provide effective post-purchase back up. Moreover all our products can be customized for your specific needs. So let’s start working together for the better
+                          <p>Our products are time tested and across a wide range of transportation vehicles. But then
+                            it’s more than just that. We also provide effective post-purchase back up. Moreover all our
+                            products can be customized for your specific needs. So let’s start working together for the
+                            better
                           </p>
                         </div>
                       </div>
@@ -556,85 +623,85 @@
 
     gsap.registerPlugin(ScrollTrigger);
 
-let panelTriggers = [];
+    let panelTriggers = [];
 
-function initPanels() {
+    function initPanels() {
 
-  // Kill old triggers
-  panelTriggers.forEach(st => st.kill());
-  panelTriggers = [];
+      // Kill old triggers
+      panelTriggers.forEach(st => st.kill());
+      panelTriggers = [];
 
-  let panels = gsap.utils.toArray(".section");
-  panels.pop(); // remove last section
+      let panels = gsap.utils.toArray(".section");
+      panels.pop(); // remove last section
 
-  panels.forEach((panel) => {
+      panels.forEach((panel) => {
 
-    let innerpanel = panel.querySelector(".section-inner");
+        let innerpanel = panel.querySelector(".section-inner");
 
-    let panelHeight = innerpanel.offsetHeight;
-    let windowHeight = window.innerHeight;
-    let difference = panelHeight - windowHeight;
+        let panelHeight = innerpanel.offsetHeight;
+        let windowHeight = window.innerHeight;
+        let difference = panelHeight - windowHeight;
 
-    let fakeScrollRatio =
-      difference > 0 ? difference / (difference + windowHeight) : 0;
+        let fakeScrollRatio =
+          difference > 0 ? difference / (difference + windowHeight) : 0;
 
-    panel.style.marginBottom = fakeScrollRatio
-      ? panelHeight * fakeScrollRatio + "px"
-      : "0px";
+        panel.style.marginBottom = fakeScrollRatio
+          ? panelHeight * fakeScrollRatio + "px"
+          : "0px";
 
-    let tl = gsap.timeline({
-      scrollTrigger: {
-        trigger: panel,
-        start: "bottom bottom",
-        end: () =>
-          fakeScrollRatio
-            ? `+=${innerpanel.offsetHeight}`
-            : "bottom top",
-        pin: true,
-        scrub: true,
-        pinSpacing: false,
-        anticipatePin: 1,
-        invalidateOnRefresh: true
-      }
-    });
+        let tl = gsap.timeline({
+          scrollTrigger: {
+            trigger: panel,
+            start: "bottom bottom",
+            end: () =>
+              fakeScrollRatio
+                ? `+=${innerpanel.offsetHeight}`
+                : "bottom top",
+            pin: true,
+            scrub: true,
+            pinSpacing: false,
+            anticipatePin: 1,
+            invalidateOnRefresh: true
+          }
+        });
 
-    if (fakeScrollRatio) {
-      tl.to(innerpanel, {
-        yPercent: -100,
-        y: window.innerHeight,
-        duration: 1 / (1 - fakeScrollRatio) - 1,
-        ease: "none"
+        if (fakeScrollRatio) {
+          tl.to(innerpanel, {
+            yPercent: -100,
+            y: window.innerHeight,
+            duration: 1 / (1 - fakeScrollRatio) - 1,
+            ease: "none"
+          });
+        }
+
+        tl.fromTo(
+          panel,
+          { scale: 1, opacity: 1 },
+          { scale: 0.7, opacity: 0.5, duration: 0.9 }
+        ).to(panel, { opacity: 0, duration: 0.1 });
+
+        panelTriggers.push(tl.scrollTrigger);
       });
+
+      ScrollTrigger.refresh();
     }
 
-    tl.fromTo(
-      panel,
-      { scale: 1, opacity: 1 },
-      { scale: 0.7, opacity: 0.5, duration: 0.9 }
-    ).to(panel, { opacity: 0, duration: 0.1 });
+    // Initial load
+    window.addEventListener("load", () => {
+      initPanels();
+    });
 
-    panelTriggers.push(tl.scrollTrigger);
-  });
+    // Resize fix
+    window.addEventListener("resize", () => {
+      initPanels();
+    });
 
-  ScrollTrigger.refresh();
-}
-
-// Initial load
-window.addEventListener("load", () => {
-  initPanels();
-});
-
-// Resize fix
-window.addEventListener("resize", () => {
-  initPanels();
-});
-
-// Fix when tab minimized
-document.addEventListener("visibilitychange", () => {
-  if (!document.hidden) {
-    ScrollTrigger.refresh();
-  }
-});
+    // Fix when tab minimized
+    document.addEventListener("visibilitychange", () => {
+      if (!document.hidden) {
+        ScrollTrigger.refresh();
+      }
+    });
 
 
     gsap.registerPlugin(MotionPathPlugin);
@@ -679,55 +746,76 @@ document.addEventListener("visibilitychange", () => {
 
     gsap.registerPlugin();
 
-const orbit = document.querySelector(".orbit");
-const icon = document.querySelector(".location-icon");
-const products = gsap.utils.toArray(".product");
+    const orbit = document.querySelector(".orbit");
+    const icon = document.querySelector(".location-icon");
+    const products = gsap.utils.toArray(".product");
 
-let total = products.length;
-let activeIndex = -1;
+    let total = products.length;
+    let activeIndex = -1;
 
-// Hide all initially
-gsap.set(products, { opacity: 0 });
+    // Hide all initially
+    gsap.set(products, { opacity: 0 });
 
-gsap.to(orbit, {
-  rotation: 360,
-  duration: 20,
-  ease: "none",
-  repeat: -1,
-  onUpdate: function () {
+    gsap.to(orbit, {
+      rotation: 360,
+      duration: 20,
+      ease: "none",
+      repeat: -1,
+      onUpdate: function () {
 
-    let progress = this.progress(); // 0 to 1
-    let index = Math.floor(progress * total);
+        let progress = this.progress(); // 0 to 1
+        let index = Math.floor(progress * total);
 
-    if (index !== activeIndex) {
-      activeIndex = index;
+        if (index !== activeIndex) {
+          activeIndex = index;
 
-      // Hide all
-      gsap.set(products, { opacity: 0 });
+          // Hide all
+          gsap.set(products, { opacity: 0 });
 
-      let current = products[index];
+          let current = products[index];
 
-      // Get icon position
-      let rect = icon.getBoundingClientRect();
-      let parentRect = orbit.parentElement.getBoundingClientRect();
+          // Get icon position
+          let rect = icon.getBoundingClientRect();
+          let parentRect = orbit.parentElement.getBoundingClientRect();
 
-      let x = rect.left - parentRect.left + rect.width / 2;
-      let y = rect.top - parentRect.top + rect.height / 2;
+          let x = rect.left - parentRect.left + rect.width / 2;
+          let y = rect.top - parentRect.top + rect.height / 2;
 
-      // Move text to icon position
-      gsap.set(current, {
-        x: x,
-        y: y
+          // Move text to icon position
+          gsap.set(current, {
+            x: x,
+            y: y
+          });
+
+          // Show only current
+          gsap.to(current, {
+            opacity: 1,
+            duration: 0.4
+          });
+        }
+      }
+    });
+    const cards = document.querySelectorAll('.service-card');
+
+    cards.forEach(card => {
+      card.addEventListener('mousemove', (e) => {
+        const rect = card.getBoundingClientRect();
+        const x = e.clientX - rect.left;
+        const y = e.clientY - rect.top;
+
+        const centerX = rect.width / 2;
+        const centerY = rect.height / 2;
+
+        const rotateX = -(y - centerY) / 15;
+        const rotateY = (x - centerX) / 15;
+
+        card.style.transform = `rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale(1.05)`;
       });
 
-      // Show only current
-      gsap.to(current, {
-        opacity: 1,
-        duration: 0.4
+      card.addEventListener('mouseleave', () => {
+        card.style.transform = "rotateX(0) rotateY(0) scale(1)";
       });
-    }
-  }
-});
+    });
   </script>
 </body>
 

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Modern Clients Section - Orbit + Network</title>
+<style>
+body {
+  margin:0;
+  font-family: Arial, Helvetica, sans-serif;
+  background:#0a0f1c;
+  color:white;
+}
+
+/* Section Title */
+.clients-section {
+  position: relative;
+  padding: 80px 5%;
+  text-align: center;
+  overflow: hidden;
+}
+.clients-section h2 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #38bdf8;
+  margin-bottom: 50px;
+}
+
+/* ----------------- Orbiting Logos ----------------- */
+.orbit-container {
+  position: relative;
+  width: 400px;
+  height: 400px;
+  margin: 0 auto 60px;
+}
+.orbit-container .client {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 70px;
+  transform-origin: -150px 0px;
+  animation: orbitSpin 20s linear infinite;
+}
+.orbit-container .client img {
+  width: 100%;
+  filter: brightness(0) invert(1);
+  transition: transform 0.3s;
+}
+.orbit-container .client img:hover {
+  transform: scale(1.2);
+}
+.orbit-container .client:nth-child(1){animation-delay:0s;}
+.orbit-container .client:nth-child(2){animation-delay:-2.5s;}
+.orbit-container .client:nth-child(3){animation-delay:-5s;}
+.orbit-container .client:nth-child(4){animation-delay:-7.5s;}
+.orbit-container .client:nth-child(5){animation-delay:-10s;}
+.orbit-container .client:nth-child(6){animation-delay:-12.5s;}
+.orbit-container .client:nth-child(7){animation-delay:-15s;}
+.orbit-container .client:nth-child(8){animation-delay:-17.5s;}
+
+@keyframes orbitSpin{
+  0% {transform: rotate(0deg);}
+  100% {transform: rotate(360deg);}
+}
+
+/* ----------------- Connected Network ----------------- */
+.network-container {
+  position: relative;
+  width: 400px;
+  height: 400px;
+  margin: 0 auto;
+}
+.network-container svg {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+.network-container .node {
+  position: absolute;
+  width: 60px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  animation: nodeMove 12s ease-in-out infinite alternate;
+}
+.network-container .node img {
+  width: 100%;
+  filter: brightness(0) invert(1);
+  transition: transform 0.3s;
+}
+.network-container .node img:hover {
+  transform: scale(1.2);
+}
+
+@keyframes nodeMove {
+  0% { transform: translate(-50%, -50%) translate(0,0);}
+  25% { transform: translate(-50%, -50%) translate(60px,40px);}
+  50% { transform: translate(-50%, -50%) translate(-50px,70px);}
+  75% { transform: translate(-50%, -50%) translate(80px,-40px);}
+  100% { transform: translate(-50%, -50%) translate(-60px,-50px);}
+}
+
+/* ----------------- Lines Between Nodes ----------------- */
+.network-container svg line {
+  stroke: rgba(56,189,248,0.6);
+  stroke-width: 2;
+  stroke-dasharray: 4 4;
+  animation: dash 4s linear infinite;
+}
+@keyframes dash{
+  0% { stroke-dashoffset:0; }
+  100% { stroke-dashoffset:20; }
+}
+
+/* Responsive */
+@media(max-width:768px){
+  .clients-section h2 { font-size: 24px; }
+  .orbit-container, .network-container { width: 300px; height: 300px; }
+  .orbit-container .client, .network-container .node { width: 50px; }
+}
+</style>
+</head>
+<body>
+
+<section class="clients-section">
+  <h2>Our Trusted Clients</h2>
+
+  <!-- Orbiting Logos -->
+  <div class="orbit-container">
+    <div class="client"><img src="https://img.icons8.com/ios-filled/100/2563eb/google-logo.png" alt="Google"></div>
+    <div class="client"><img src="https://img.icons8.com/ios-filled/100/2563eb/microsoft.png" alt="Microsoft"></div>
+    <div class="client"><img src="https://img.icons8.com/ios-filled/100/2563eb/amazon.png" alt="Amazon"></div>
+    <div class="client"><img src="https://img.icons8.com/ios-filled/100/2563eb/apple-logo.png" alt="Apple"></div>
+    <div class="client"><img src="https://img.icons8.com/ios-filled/100/2563eb/facebook.png" alt="Facebook"></div>
+    <div class="client"><img src="https://img.icons8.com/ios-filled/100/2563eb/tesla.png" alt="Tesla"></div>
+    <div class="client"><img src="https://img.icons8.com/ios-filled/100/2563eb/intel.png" alt="Intel"></div>
+    <div class="client"><img src="https://img.icons8.com/ios-filled/100/2563eb/ibm.png" alt="IBM"></div>
+  </div>
+
+  <!-- Connected Network -->
+  <div class="network-container">
+    <svg>
+      <line x1="50" y1="50" x2="150" y2="100"></line>
+      <line x1="150" y1="100" x2="250" y2="150"></line>
+      <line x1="250" y1="150" x2="100" y2="250"></line>
+      <line x1="100" y1="250" x2="50" y2="50"></line>
+    </svg>
+    <div class="node" style="animation-delay:0s;"><img src="https://img.icons8.com/ios-filled/100/2563eb/google-logo.png"></div>
+    <div class="node" style="animation-delay:1s;"><img src="https://img.icons8.com/ios-filled/100/2563eb/microsoft.png"></div>
+    <div class="node" style="animation-delay:2s;"><img src="https://img.icons8.com/ios-filled/100/2563eb/amazon.png"></div>
+    <div class="node" style="animation-delay:3s;"><img src="https://img.icons8.com/ios-filled/100/2563eb/apple-logo.png"></div>
+    <div class="node" style="animation-delay:4s;"><img src="https://img.icons8.com/ios-filled/100/2563eb/facebook.png"></div>
+  </div>
+</section>
+
+</body>
+</html>
